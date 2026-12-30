@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waddah Moghram, Ph.D. | Software &amp; Embedded Firmware Engineer</title>
+  <meta name="description" content="Waddah Moghram, Ph.D. — Software &amp; Embedded Firmware Engineer (ex-Meta, ex-Microsoft, ex-Amazon, ex-Solidigm) and Ph.D. in Biomedical Engineering. Real-time embedded firmware, closed-loop instrumentation, and hardware-software systems." />
+  <link rel="canonical" href="https://waddahmoghram.com/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Waddah Moghram, Ph.D. | Software &amp; Embedded Firmware Engineer" />
+  <meta property="og:description" content="Real-time embedded firmware, closed-loop instrumentation, biomedical engineering research, and developer tools." />
+  <meta property="og:url" content="https://waddahmoghram.com/" />
+  <meta property="og:site_name" content="Waddah Moghram, Ph.D." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Waddah Moghram, Ph.D." />
+  <meta name="twitter:description" content="Software &amp; Embedded Firmware Engineer | Ph.D. in Biomedical Engineering" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://waddahmoghram.com/#person",
+    "name": "Waddah Moghram",
+    "alternateName": "Waddah I. Moghram",
+    "honorificSuffix": "Ph.D.",
+    "url": "https://waddahmoghram.com/",
+    "mainEntityOfPage": "https://waddahmoghram.com/",
+    "jobTitle": "Software & Embedded Firmware Engineer",
+    "description": "Software and embedded firmware engineer (ex-Meta, ex-Microsoft, ex-Amazon, ex-Solidigm) with a Ph.D. in Biomedical Engineering, specializing in real-time embedded firmware, closed-loop instrumentation, hardware-software co-design, and biomedical mechanobiology.",
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Iowa",
+        "sameAs": "https://uiowa.edu/"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Iowa State University",
+        "sameAs": "https://www.iastate.edu/"
+      }
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "Ph.D. in Biomedical Engineering",
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Iowa"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "M.S. in Biomedical Engineering",
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Iowa"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "B.S. in Chemical Engineering",
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "Iowa State University"
+        }
+      }
+    ],
+    "knowsAbout": [
+      "Embedded Firmware",
+      "Real-Time Operating Systems",
+      "C/C++",
+      "Hardware-Software Co-Design",
+      "Closed-Loop Instrumentation",
+      "Magnetic Tweezers",
+      "Traction Force Microscopy",
+      "Biomedical Engineering",
+      "Developer Tools",
+      "Model Context Protocol"
+    ],
+    "sameAs": [
+      "https://github.com/waddahmoghram",
+      "https://www.linkedin.com/in/moghram",
+      "https://scholar.google.com/citations?user=QJumeeQAAAAJ",
+      "https://orcid.org/0000-0002-5888-529X",
+      "https://www.researchgate.net/profile/Waddah-Moghram",
+      "https://uiowa.academia.edu/WaddahMoghram",
+      "https://marketplace.visualstudio.com/publishers/WaddahMoghram"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --bg-card: #151e30;
+      --border: #243047;
+      --text: #e5ecf6;
+      --text-muted: #9aa8bf;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      --radius: 14px;
+      --max-w: 1080px;
+    }
+
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --bg-card: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #0284c7;
+      --accent-2: #4f46e5;
+      --accent-soft: rgba(2, 132, 199, 0.10);
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.08), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(129, 140, 248, 0.08), transparent 40%);
+      min-height: 100vh;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .brand span { color: var(--accent); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+    }
+    .nav-links a { color: var(--text-muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .theme-btn {
+      background: var(--bg-card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+
+    .hero { padding: 76px 0 48px; }
+    .kicker {
+      color: var(--accent);
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.25rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+    }
+    .gradient-text {
+      background: linear-gradient(95deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      max-width: 780px;
+      margin-bottom: 26px;
+    }
+    .hero-sub strong { color: var(--text); }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 14px;
+      border-radius: 9px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .pill:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+    .cred-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 26px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    .cred-strip strong { color: var(--text); }
+
+    section { padding: 42px 0; }
+    h2 {
+      font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .card p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 12px;
+    }
+    .tag {
+      font-size: 0.78rem;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .pub-list { list-style: none; padding: 0; }
+    .pub-list li {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+    .pub-list li:last-child { border-bottom: none; }
+    .pub-list strong { color: var(--text); }
+    .pub-links { margin-top: 4px; font-size: 0.88rem; }
+
+    footer {
+      padding: 28px 0 44px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 720px) {
+      .nav-links a:not(.keep) { display: none; }
+      .hero { padding: 52px 0 36px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Waddah Moghram<span>, Ph.D.</span></div>
+      <nav class="nav-links">
+        <a href="#areas">Core Areas</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Open Source</a>
+        <a href="#education">Education</a>
+        <a href="#profiles" class="keep">Profiles</a>
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Software &amp; Embedded Firmware Engineer</div>
+      <h1>
+        Real-Time Firmware, <span class="gradient-text">Closed-Loop Instrumentation</span> &amp; Hardware-Software Systems
+      </h1>
+      <p class="hero-sub">
+        <strong>Waddah Moghram, Ph.D.</strong> &mdash; Software &amp; Embedded Firmware Engineer
+        (ex-Meta, ex-Microsoft, ex-Amazon, ex-Solidigm) with a <strong>Ph.D. in Biomedical Engineering</strong>.
+        I build real-time embedded firmware, closed-loop instrumentation, and hardware-software systems—combining
+        industry experience across AR/VR, storage, and consumer/cloud platforms with doctoral research in
+        biomedical instrumentation and cellular mechanobiology.
+      </p>
+      <div class="pill-row">
+        <a class="pill" href="https://github.com/waddahmoghram" target="_blank" rel="noopener">GitHub</a>
+        <a class="pill" href="https://www.linkedin.com/in/moghram" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="pill" href="https://scholar.google.com/citations?user=QJumeeQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="pill" href="https://orcid.org/0000-0002-5888-529X" target="_blank" rel="noopener">ORCID</a>
+        <a class="pill" href="https://www.researchgate.net/profile/Waddah-Moghram" target="_blank" rel="noopener">ResearchGate</a>
+        <a class="pill" href="https://marketplace.visualstudio.com/items?itemName=WaddahMoghram.view-patch" target="_blank" rel="noopener">VS Code Marketplace</a>
+      </div>
+      <div class="cred-strip">
+        <div><strong>Industry:</strong> Meta &middot; Microsoft &middot; Amazon &middot; Solidigm</div>
+        <div><strong>Doctorate:</strong> Ph.D. Biomedical Engineering, University of Iowa</div>
+      </div>
+    </section>
+
+    <section id="areas">
+      <div class="kicker">Focus</div>
+      <h2>Core Areas</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Embedded Systems &amp; Firmware</h3>
+          <p>
+            Real-time control loops, C/C++, RTOS, hardware-software co-design, sensor integration, and low-latency instrumentation.
+          </p>
+          <div class="tags">
+            <span class="tag">C / C++</span>
+            <span class="tag">RTOS</span>
+            <span class="tag">Control Loops</span>
+            <span class="tag">Hardware-Software</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Biomedical Instrumentation &amp; Mechanobiology</h3>
+          <p>
+            Magnetic tweezers with real-time magnetic flux density feedback control, traction force microscopy (TFM), and microrheology.
+          </p>
+          <div class="tags">
+            <span class="tag">Magnetic Tweezers</span>
+            <span class="tag">TFM</span>
+            <span class="tag">Microrheology</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Developer Tools &amp; Automation</h3>
+          <p>
+            VS Code extensions, Model Context Protocol (MCP) tooling, workflow automation, and scientific data-acquisition pipelines.
+          </p>
+          <div class="tags">
+            <span class="tag">VS Code Extensions</span>
+            <span class="tag">MCP</span>
+            <span class="tag">DAQ Pipelines</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="kicker">Research</div>
+      <h2>Selected Publications &amp; Science Press</h2>
+      <div class="card">
+        <ul class="pub-list">
+          <li>
+            <strong>Magnetic tweezers with magnetic flux density feedback control</strong> &mdash;
+            <em>Review of Scientific Instruments</em> (2021) &middot; <strong>Featured Article &amp; Editor's Pick</strong>
+            <div class="pub-links">
+              <a href="https://doi.org/10.1063/5.0039696" target="_blank" rel="noopener">DOI: 10.1063/5.0039696</a> &middot;
+              <a href="https://pubs.aip.org/aip/sci/article/2021/12/121106/364920" target="_blank" rel="noopener">Featured in AIP Scilight</a>
+            </div>
+          </li>
+          <li>
+            <strong>Integration of magnetic tweezers and traction force microscopy for the exploration of matrix rheology and keratinocyte mechanobiology: Model force- and displacement-controlled experiments</strong> &mdash;
+            <em>AIP Advances</em> (2021) &middot; <strong>Featured Article &amp; Editor's Pick</strong>
+            <div class="pub-links">
+              <a href="https://doi.org/10.1063/5.0041262" target="_blank" rel="noopener">DOI: 10.1063/5.0041262</a> &middot;
+              <a href="https://pubs.aip.org/aip/sci/article/2021/16/161107/364845/Meshing-two-techniques-to-reveal-mechanisms" target="_blank" rel="noopener">Featured in AIP Scilight ("Meshing two techniques to reveal mechanisms")</a>
+            </div>
+          </li>
+          <li>
+            <strong>Doctoral Dissertation: Integration of magnetic tweezers and traction force microscopy to investigate extracellular matrix microrheology and keratinocyte mechanobiology</strong> &mdash;
+            University of Iowa (2022)
+            <div class="pub-links">
+              <a href="https://doi.org/10.25820/etd.006783" target="_blank" rel="noopener">Iowa Research Online (DOI: 10.25820/etd.006783)</a>
+            </div>
+          </li>
+          <li>
+            <strong>Earlier Research Acknowledgements:</strong> Acknowledged undergraduate research contributor (experimental work &amp; figure) in
+            <a href="https://journals.asm.org/doi/10.1128/AEM.02026-09" target="_blank" rel="noopener"><em>Applied and Environmental Microbiology</em> (ASM, 2010)</a> &middot;
+            <a href="https://dr.lib.iastate.edu/server/api/core/bitstreams/0de4e7a2-7d81-47a0-a5f3-acfd3ed05331/content" target="_blank" rel="noopener">Iowa State University Digital Repository</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="kicker">Software &amp; Hardware</div>
+      <h2>Selected Open-Source &amp; Tools</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3><a href="https://github.com/waddahmoghram/vscode-view-patch" target="_blank" rel="noopener">vscode-view-patch</a></h3>
+          <p>
+            Visual Studio Code extension to review <code>.patch</code> and <code>.diff</code> files side by side with Git-backed or repository-free hunk views.
+            <a href="https://marketplace.visualstudio.com/items?itemName=WaddahMoghram.view-patch" target="_blank" rel="noopener">VS Code Marketplace</a>
+          </p>
+        </div>
+        <div class="card">
+          <h3><a href="https://github.com/waddahmoghram/RealTimeFluxBasedMagneticTweezer" target="_blank" rel="noopener">RealTimeFluxBasedMagneticTweezer</a></h3>
+          <p>
+            Real-time magnetic flux density feedback control and sensor calibration system for magnetic tweezers instrumentation.
+          </p>
+        </div>
+        <div class="card">
+          <h3><a href="https://github.com/waddahmoghram/Integrated_MT_TFM" target="_blank" rel="noopener">Integrated_MT_TFM</a></h3>
+          <p>
+            Integrated magnetic tweezers and traction force microscopy analysis and experimental framework.
+          </p>
+        </div>
+        <div class="card">
+          <h3><a href="https://github.com/waddahmoghram/personal-automation-hub" target="_blank" rel="noopener">personal-automation-hub</a></h3>
+          <p>
+            Self-hosted Model Context Protocol (MCP) tools with policy-gated actions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="kicker">Academic Background</div>
+      <h2>Education &amp; Honors</h2>
+      <div class="card">
+        <ul class="pub-list">
+          <li>
+            <strong>Ph.D., Biomedical Engineering</strong> &mdash; University of Iowa
+            <div class="pub-links">Featured Articles, Editor's Picks &amp; AIP Scilight Highlights; Krishnan B. Chandran Graduate Student Travel Award</div>
+          </li>
+          <li>
+            <strong>M.S., Biomedical Engineering</strong> &mdash; University of Iowa
+          </li>
+          <li>
+            <strong>B.S., Chemical Engineering</strong> &mdash; Iowa State University
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="profiles">
+      <div class="kicker">Links</div>
+      <h2>Profiles</h2>
+      <div class="pill-row">
+        <a class="pill" href="https://github.com/waddahmoghram" target="_blank" rel="noopener">GitHub</a>
+        <a class="pill" href="https://www.linkedin.com/in/moghram" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="pill" href="https://scholar.google.com/citations?user=QJumeeQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="pill" href="https://orcid.org/0000-0002-5888-529X" target="_blank" rel="noopener">ORCID</a>
+        <a class="pill" href="https://www.researchgate.net/profile/Waddah-Moghram" target="_blank" rel="noopener">ResearchGate</a>
+        <a class="pill" href="https://uiowa.academia.edu/WaddahMoghram" target="_blank" rel="noopener">Academia.edu</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div>&copy; 2026 Waddah Moghram, Ph.D.</div>
+    <div>waddahmoghram.com &middot; Hosted on GitHub Pages</div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    btn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+    });
+  </script>
+</body>
+</html>
